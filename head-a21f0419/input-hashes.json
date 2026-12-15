@@ -1,0 +1,22 @@
+{
+  "prompt_sha256": "f25573be219e7a3e3e2fcee28e96754a3b87020274d0ff694f6c751fe0c9a7fb",
+  "request": {
+    "short_edge": 768,
+    "aspect_ratio": "16:9",
+    "fps": 24,
+    "num_inference_steps": 8,
+    "seed": 2026121501,
+    "flow_shift": 12,
+    "extra_params": "{\"task\": \"ref2va\", \"duration\": 8, \"audio_flow_shift\": 3, \"preencode_mp4\": false}"
+  },
+  "reference_sha256": [
+    "10eabde5c43107297ae17fff1757898a848251bd412f2c32bbab0882add85514",
+    "9922fb07a074a5d41dec9937429d2b7169e9f67278b18878e28491e470c3fe12",
+    "5dda7b911a87809d892847cc8db76a31c8c3c47e27b3da5506b10c1a460cbf9a",
+    "8d93bcef66f3c245660af32aadaa354d8959f787fe1215a22d68292c23384583",
+    "805a0bac23ffe8d4a9456802d4346bf781f3def347e3d74039dc5b9492ed3590",
+    "938edc9b9ab19090e073ca4f422f9cc7bab68b5b80a3ac608affd095b0cdb0a2",
+    "25bfe8e8014978db00da93870ee52cd51129a6212f4f3f5e92e1eabde68d8f31",
+    "9e8e2afcb50fffee36f641bd239e16ff453d2621ccfe6352395d730bccada45c"
+  ]
+}

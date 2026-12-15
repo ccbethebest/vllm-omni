@@ -1,8 +1,10 @@
+[Five-arm test on a21f0419](head-a21f0419/README.md) includes stage timings, allocator peaks and original videos. The five-scene report below describes the earlier patched build.
+
 # MiniMax-H3 Ref2VA · PR [#11945](https://github.com/vllm-project/vllm-omni/pull/11945) · Case 03
 
 **With Ref sparsity and caching already enabled, turning on Ulysses overlap and token reordering together reduced mean E2E latency by 3.56% and DiT time by 3.96%.** B was faster than A on all five cases. All 15 paired A/B MP4s were byte-identical. The larger reductions of 8.45% E2E and 9.60% DiT versus baseline include the effects of Ref sparsity and caching.
 
-> **Revision tested on 2026-12-15.** The four-NPU run used [vLLM-Omni 9330f20d](https://github.com/vllm-project/vllm-omni/commit/9330f20d828e5306d8ec42519bf0354dc74819d2) with two benchmark changes in all three arms. The first accepted and forwarded `image_sparsity`. The second allocated the packet Ref KV pool on NPU and skipped host reloads. [d652ac1c](https://github.com/vllm-project/vllm-omni/commit/d652ac1cb92232d2ba3c6885cd0c4040e26c4f04) subsequently added the configuration fix, preserving the default kwargs when sparsity is zero. The residency change remains benchmark-only. A clean four-NPU run on d652ac1c is still outstanding.
+> **Revision tested on 2026-12-15.** The four-NPU run used [vLLM-Omni 9330f20d](https://github.com/vllm-project/vllm-omni/commit/9330f20d828e5306d8ec42519bf0354dc74819d2) with two benchmark changes in all three arms. The first accepted and forwarded `image_sparsity`. The second allocated the packet Ref KV pool on NPU and skipped host reloads. [d652ac1c](https://github.com/vllm-project/vllm-omni/commit/d652ac1cb92232d2ba3c6885cd0c4040e26c4f04) subsequently added the configuration fix, preserving the default kwargs when sparsity is zero. That historical run used a separate residency patch. The new test uses the explicit packet residency option in the submitted code.
 
 ### What changed between arms
 

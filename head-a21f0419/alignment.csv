@@ -1,0 +1,7 @@
+reference,variant,decoded_video_match,decoded_audio_match,ssim,psnr
+baseline,image,False,False,0.604985,15.421449
+image,A,False,False,0.603368,15.733093
+A,overlap,True,True,1.000000,inf
+overlap,B,True,True,1.000000,inf
+A,B,True,True,1.000000,inf
+baseline,B,False,False,0.571852,14.445570

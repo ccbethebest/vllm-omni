@@ -1,3 +1,5 @@
+[Five cases on a21f0419, four complete configurations and an image-only subset](full03-a21f0419/README.md) with fresh VBench, allocator peaks and original output files.
+
 [Five-arm test on a21f0419](head-a21f0419/README.md) includes stage timings, allocator peaks and original videos. The five-scene report below describes the earlier patched build.
 
 # MiniMax-H3 Ref2VA · PR [#11945](https://github.com/vllm-project/vllm-omni/pull/11945) · Case 03

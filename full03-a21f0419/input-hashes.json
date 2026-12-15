@@ -1,0 +1,112 @@
+{
+  "01_8s_iced_coffee_8img": {
+    "prompt_sha256": "f25573be219e7a3e3e2fcee28e96754a3b87020274d0ff694f6c751fe0c9a7fb",
+    "request": {
+      "short_edge": 768,
+      "aspect_ratio": "16:9",
+      "fps": 24,
+      "num_inference_steps": 8,
+      "seed": 2026121501,
+      "flow_shift": 12,
+      "extra_params": "{\"task\": \"ref2va\", \"duration\": 8, \"audio_flow_shift\": 3, \"preencode_mp4\": false}"
+    },
+    "reference_sha256": [
+      "10eabde5c43107297ae17fff1757898a848251bd412f2c32bbab0882add85514",
+      "9922fb07a074a5d41dec9937429d2b7169e9f67278b18878e28491e470c3fe12",
+      "5dda7b911a87809d892847cc8db76a31c8c3c47e27b3da5506b10c1a460cbf9a",
+      "8d93bcef66f3c245660af32aadaa354d8959f787fe1215a22d68292c23384583",
+      "805a0bac23ffe8d4a9456802d4346bf781f3def347e3d74039dc5b9492ed3590",
+      "938edc9b9ab19090e073ca4f422f9cc7bab68b5b80a3ac608affd095b0cdb0a2",
+      "25bfe8e8014978db00da93870ee52cd51129a6212f4f3f5e92e1eabde68d8f31",
+      "9e8e2afcb50fffee36f641bd239e16ff453d2621ccfe6352395d730bccada45c"
+    ]
+  },
+  "02_8s_surf_bay_8img": {
+    "prompt_sha256": "524462032d22582fc8f0539cf1f7be7993cfa59d28941d61da944d028c7abc21",
+    "request": {
+      "short_edge": 768,
+      "aspect_ratio": "16:9",
+      "fps": 24,
+      "num_inference_steps": 8,
+      "seed": 2026121502,
+      "flow_shift": 12,
+      "extra_params": "{\"task\": \"ref2va\", \"duration\": 8, \"audio_flow_shift\": 3, \"preencode_mp4\": false}"
+    },
+    "reference_sha256": [
+      "0e61f1c367b40fcfad1c09fe80c15016a477fc3dfb599513dfc04434d143751e",
+      "8952edc29d758d7e32afdc9367cc33764e7cf8e663b28c5781d958eab797fc80",
+      "26d9641f271418dd8ddca728f6d4797a4a84f29cbf189a49db324aaa1ee9e58a",
+      "555725f7c28c0515fc7868df6a0cd48315de366f3ef95f593a876acad8ee22fa",
+      "ba58fab6dcd5f2e9f1344e96bdc3305d98b8f65ae34a7bb8be1e4cf459d64726",
+      "74bc905a3c836d50c4857bae817f75fed3f80899c08eeab127eeb8857aed9f45",
+      "1577f77d457fa2ebadaf0f322a0c35fc06b2f8537722c3d1667ef09c5a268ad1",
+      "6da2d876bad7ad18bf0de93dbdc8cc21e22999e0abc678df818dd5ac7548fb60"
+    ]
+  },
+  "03_10s_flower_shop_dog_8img": {
+    "prompt_sha256": "2780b84d7bcdc59f5e39ea360d7d40a4e7095e412ba5afa2b2a3c86069573e88",
+    "request": {
+      "short_edge": 768,
+      "aspect_ratio": "9:16",
+      "fps": 24,
+      "num_inference_steps": 8,
+      "seed": 2026121503,
+      "flow_shift": 12,
+      "extra_params": "{\"task\": \"ref2va\", \"duration\": 10, \"audio_flow_shift\": 3, \"preencode_mp4\": false}"
+    },
+    "reference_sha256": [
+      "2442dbe3a7cfa09c8e2f062cd5f48f3b653972ab9c467ff6510f14037482fc19",
+      "5c09830117da15dd67cec72149291b7c56584070b477b38b0aed19ba6f10fe20",
+      "d6a31f66a40ea76f535726afdb31e59a0849f41f310146a7be43b97b433fd442",
+      "e040b1ca5976966f56260f41c2e9ee1aab091c63d742fc19cf6ff624089a5b81",
+      "f195159f9b19633920d672b61d0cdc3e25a712e7decb4d9c88d4f21aace53582",
+      "08331ef5559663601e836ad8028d6f4e0b85e700e095dac0fc1c61329004a4d8",
+      "5cac23444d7bb651b652c5aef784b90f8821e737a6ad03fa4035db917c0b8bf0",
+      "c2cb8d6999d724ab10cfe5653a5d176e3dde13a8ba8b39a466127747c1e307f1"
+    ]
+  },
+  "04_10s_cats_reading_nook_8img": {
+    "prompt_sha256": "a10dd904d7cd5dde69cfc90acb52f498da21037d41cd58def52d67421a001a7a",
+    "request": {
+      "short_edge": 768,
+      "aspect_ratio": "9:16",
+      "fps": 24,
+      "num_inference_steps": 8,
+      "seed": 2026121504,
+      "flow_shift": 12,
+      "extra_params": "{\"task\": \"ref2va\", \"duration\": 10, \"audio_flow_shift\": 3, \"preencode_mp4\": false}"
+    },
+    "reference_sha256": [
+      "d8779f035376b07debaba3c23bc472cff6e7da3958a6b301168bb01936d9fff5",
+      "536e1b5b9321fabe27157055a110e7c441e5a89af92104bc3bbd2a5c38445b6d",
+      "e710ecf2c77e46042a5f5c2ee3e0a18ade3ccd63afb9a935994d00fcf8578f0f",
+      "ac1df91881156a5a3356089fae99599a73d81cde164ea6d8f176c8e6124eab9b",
+      "8d1e0533c9354c72df395247f58419b41216cdb549dc192c0f0cdedf59c3fe6b",
+      "12c294aebc0a70641a51145320b00f12c313c4af716d91708dcf7195ad7e85d1",
+      "fa1c72f287d662ec8859e57d47782553f6292b725c6a302e4185e35550d5a429",
+      "7660d329acbd86087874c57b61afc9ecfd460e0f8decf5713acb4dedb5669db0"
+    ]
+  },
+  "05_12s_lake_camp_8img": {
+    "prompt_sha256": "43c3d8ab438363aaa75553fe3fe7195b879c7a75bb27249ef904aa05aef96b48",
+    "request": {
+      "short_edge": 768,
+      "aspect_ratio": "16:9",
+      "fps": 24,
+      "num_inference_steps": 8,
+      "seed": 2026121505,
+      "flow_shift": 12,
+      "extra_params": "{\"task\": \"ref2va\", \"duration\": 12, \"audio_flow_shift\": 3, \"preencode_mp4\": false}"
+    },
+    "reference_sha256": [
+      "c8960894b93b9716c259258c48aaf0b825bf74b8d4ec39558329ade7cf3a9d6b",
+      "e89000ff5f5d45a7d7ba5be3cd492a0a825bb31fbd423525775f6a37d834a5c4",
+      "390d162b36a1af448ca73d6cababe89fbfe551a81ff80a63053375b48fb9d93a",
+      "7ad4134f39947fabe66fa2b21d0f18d5f3495ab83e0ff8482368a49710476cb2",
+      "52d89da766caf1c431d2a90d350aae6f6a95cc4be24a8469c6d8eb552b0b8456",
+      "9efc2116833958d90b6484d16d9a92e230caee37c9ebadfb398b0602d5a61b69",
+      "c3cdc03bcfead59cf0a8f98f0dd39d88424b5bee80b6547e0302e922c1f62e95",
+      "aa0fa61f352e5b007a988acc9228d9842f9834031124f1b33749f1107097295d"
+    ]
+  }
+}

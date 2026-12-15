@@ -1,0 +1,160 @@
+{
+  "mean_case_median": {
+    "baseline": {
+      "e2e_s_median": 112.48838428594172,
+      "dit_s_median": 96.8427156
+    },
+    "A": {
+      "e2e_s_median": 106.78935588002204,
+      "dit_s_median": 91.1576098
+    },
+    "B": {
+      "e2e_s_median": 102.98435730193742,
+      "dit_s_median": 87.5461848
+    },
+    "A_vs_baseline_pct": {
+      "e2e_s_median": -5.066326129667697,
+      "dit_s_median": -5.870452686892646
+    },
+    "B_vs_baseline_pct": {
+      "e2e_s_median": -8.448896341017198,
+      "dit_s_median": -9.59961804292898
+    },
+    "B_vs_A_pct": {
+      "e2e_s_median": -3.5630878627637252,
+      "dit_s_median": -3.9617372679291107
+    }
+  },
+  "cases": {
+    "01_8s_iced_coffee_8img": {
+      "baseline": {
+        "e2e_s_median": 96.65368674998172,
+        "dit_s_median": 82.700289
+      },
+      "A": {
+        "e2e_s_median": 90.84812822006643,
+        "dit_s_median": 77.003479
+      },
+      "B": {
+        "e2e_s_median": 87.09673171979375,
+        "dit_s_median": 73.410915
+      },
+      "A_vs_baseline_pct": {
+        "e2e_s_median": -6.00655673376721,
+        "dit_s_median": -6.8885007161220475
+      },
+      "B_vs_baseline_pct": {
+        "e2e_s_median": -9.887832892406223,
+        "dit_s_median": -11.232577433919245
+      },
+      "B_vs_A_pct": {
+        "e2e_s_median": -4.129305219349666,
+        "dit_s_median": -4.665456738649432
+      }
+    },
+    "02_8s_surf_bay_8img": {
+      "baseline": {
+        "e2e_s_median": 94.54653750010766,
+        "dit_s_median": 80.665706
+      },
+      "A": {
+        "e2e_s_median": 88.62085143988952,
+        "dit_s_median": 74.73445
+      },
+      "B": {
+        "e2e_s_median": 86.48954665986821,
+        "dit_s_median": 72.695324
+      },
+      "A_vs_baseline_pct": {
+        "e2e_s_median": -6.267480773911361,
+        "dit_s_median": -7.352884260381987
+      },
+      "B_vs_baseline_pct": {
+        "e2e_s_median": -8.52171962429642,
+        "dit_s_median": -9.88075651380278
+      },
+      "B_vs_A_pct": {
+        "e2e_s_median": -2.4049698749136317,
+        "dit_s_median": -2.728495359235261
+      }
+    },
+    "03_10s_flower_shop_dog_8img": {
+      "baseline": {
+        "e2e_s_median": 125.62566765979864,
+        "dit_s_median": 108.6735
+      },
+      "A": {
+        "e2e_s_median": 118.46524282009341,
+        "dit_s_median": 101.56468
+      },
+      "B": {
+        "e2e_s_median": 114.87501746998169,
+        "dit_s_median": 98.170119
+      },
+      "A_vs_baseline_pct": {
+        "e2e_s_median": -5.699810375612147,
+        "dit_s_median": -6.541447547010093
+      },
+      "B_vs_baseline_pct": {
+        "e2e_s_median": -8.557686012806165,
+        "dit_s_median": -9.665080263357673
+      },
+      "B_vs_A_pct": {
+        "e2e_s_median": -3.030614942109222,
+        "dit_s_median": -3.3422652441774003
+      }
+    },
+    "04_10s_cats_reading_nook_8img": {
+      "baseline": {
+        "e2e_s_median": 114.76464095991105,
+        "dit_s_median": 98.8658
+      },
+      "A": {
+        "e2e_s_median": 110.946660019923,
+        "dit_s_median": 94.992025
+      },
+      "B": {
+        "e2e_s_median": 107.01024159998633,
+        "dit_s_median": 91.328958
+      },
+      "A_vs_baseline_pct": {
+        "e2e_s_median": -3.3267920398249884,
+        "dit_s_median": -3.918215399056091
+      },
+      "B_vs_baseline_pct": {
+        "e2e_s_median": -6.756784402465432,
+        "dit_s_median": -7.623305531336411
+      },
+      "B_vs_A_pct": {
+        "e2e_s_median": -3.5480278714382196,
+        "dit_s_median": -3.856183716475148
+      }
+    },
+    "05_12s_lake_camp_8img": {
+      "baseline": {
+        "e2e_s_median": 130.85138855990954,
+        "dit_s_median": 113.308283
+      },
+      "A": {
+        "e2e_s_median": 125.06589690013789,
+        "dit_s_median": 107.493415
+      },
+      "B": {
+        "e2e_s_median": 119.4502490600571,
+        "dit_s_median": 102.125608
+      },
+      "A_vs_baseline_pct": {
+        "e2e_s_median": -4.421421678015136,
+        "dit_s_median": -5.131900198328843
+      },
+      "B_vs_baseline_pct": {
+        "e2e_s_median": -8.713044336271981,
+        "dit_s_median": -9.869247599489261
+      },
+      "B_vs_A_pct": {
+        "e2e_s_median": -4.490151175715584,
+        "dit_s_median": -4.993614725143858
+      }
+    }
+  }
+}

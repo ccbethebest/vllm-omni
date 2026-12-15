@@ -1,0 +1,10 @@
+{
+  "requests": 48,
+  "unique_timed": 10,
+  "identical_pairs": {
+    "baseline-A": 0,
+    "baseline-B": 0,
+    "A-B": 15
+  },
+  "rank_checks": 128
+}

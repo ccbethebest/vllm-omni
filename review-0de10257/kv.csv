@@ -1,0 +1,9 @@
+rank,pid,host_bytes,device_staging_bytes,refresh_steps,h2d_steps,captured_layers,substituted_layers,block_cached_layers,prefetched_layers,ready_wait_layers,h2d_bytes,projection_skipped_layers,projection_skipped_rows,projection_total_rows,dequantized_layers,quantization_fallbacks
+0,162,0,0,1,0,50,350,0,0,0,0,350,257600,1946000,0,0
+1,163,0,0,1,0,50,350,0,0,0,0,350,257600,1946000,0,0
+2,164,0,0,1,0,50,350,0,0,0,0,350,257600,1946000,0,0
+3,165,0,0,1,0,50,350,0,0,0,0,350,257600,1946000,0,0
+4,166,0,0,1,0,50,350,0,0,0,0,350,257600,1946000,0,0
+5,167,0,0,1,0,50,350,0,0,0,0,350,257600,1946000,0,0
+6,168,0,0,1,0,50,350,0,0,0,0,350,257600,1946000,0,0
+7,169,0,0,1,0,50,350,0,0,0,0,350,257600,1946000,0,0

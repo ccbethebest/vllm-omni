@@ -1,0 +1,19 @@
+{
+  "short_edge": 768,
+  "aspect_ratio": "16:9",
+  "fps": 24,
+  "num_inference_steps": 8,
+  "seed": 2026121501,
+  "flow_shift": 12,
+  "extra_params": {
+    "task": "ref2va",
+    "duration": 4,
+    "audio_flow_shift": 3,
+    "preencode_mp4": false
+  },
+  "prompt_sha256": "6cc99548d42b98348b4e5418cee6062edbf6a863fe415da504b00cb15fef82f7",
+  "reference_sha256": [
+    "10eabde5c43107297ae17fff1757898a848251bd412f2c32bbab0882add85514",
+    "9922fb07a074a5d41dec9937429d2b7169e9f67278b18878e28491e470c3fe12"
+  ]
+}

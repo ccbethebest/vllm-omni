@@ -1,0 +1,402 @@
+[
+  {
+    "rank": 0,
+    "parameters": {
+      "npu": 40653023417
+    },
+    "data": {
+      "text_embeddings": [
+        "npu:0",
+        [
+          5948,
+          5120
+        ]
+      ],
+      "text_tags": [
+        "npu:0",
+        [
+          5948
+        ]
+      ],
+      "visual_condition": [
+        "npu:0",
+        [
+          5888,
+          96
+        ]
+      ],
+      "request_context": {
+        "text_embeddings": [
+          "npu:0",
+          [
+            5948,
+            5120
+          ]
+        ],
+        "text_tags": [
+          "npu:0",
+          [
+            5948
+          ]
+        ],
+        "visual_condition": [
+          "npu:0",
+          [
+            5888,
+            96
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "rank": 1,
+    "parameters": {
+      "npu": 40653023417
+    },
+    "data": {
+      "text_embeddings": [
+        "npu:1",
+        [
+          5948,
+          5120
+        ]
+      ],
+      "text_tags": [
+        "npu:1",
+        [
+          5948
+        ]
+      ],
+      "visual_condition": [
+        "npu:1",
+        [
+          5888,
+          96
+        ]
+      ],
+      "request_context": {
+        "text_embeddings": [
+          "npu:1",
+          [
+            5948,
+            5120
+          ]
+        ],
+        "text_tags": [
+          "npu:1",
+          [
+            5948
+          ]
+        ],
+        "visual_condition": [
+          "npu:1",
+          [
+            5888,
+            96
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "rank": 2,
+    "parameters": {
+      "npu": 40653023417
+    },
+    "data": {
+      "text_embeddings": [
+        "npu:2",
+        [
+          5948,
+          5120
+        ]
+      ],
+      "text_tags": [
+        "npu:2",
+        [
+          5948
+        ]
+      ],
+      "visual_condition": [
+        "npu:2",
+        [
+          5888,
+          96
+        ]
+      ],
+      "request_context": {
+        "text_embeddings": [
+          "npu:2",
+          [
+            5948,
+            5120
+          ]
+        ],
+        "text_tags": [
+          "npu:2",
+          [
+            5948
+          ]
+        ],
+        "visual_condition": [
+          "npu:2",
+          [
+            5888,
+            96
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "rank": 3,
+    "parameters": {
+      "npu": 40653023417
+    },
+    "data": {
+      "text_embeddings": [
+        "npu:3",
+        [
+          5948,
+          5120
+        ]
+      ],
+      "text_tags": [
+        "npu:3",
+        [
+          5948
+        ]
+      ],
+      "visual_condition": [
+        "npu:3",
+        [
+          5888,
+          96
+        ]
+      ],
+      "request_context": {
+        "text_embeddings": [
+          "npu:3",
+          [
+            5948,
+            5120
+          ]
+        ],
+        "text_tags": [
+          "npu:3",
+          [
+            5948
+          ]
+        ],
+        "visual_condition": [
+          "npu:3",
+          [
+            5888,
+            96
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "rank": 4,
+    "parameters": {
+      "npu": 40653023417
+    },
+    "data": {
+      "text_embeddings": [
+        "npu:4",
+        [
+          5948,
+          5120
+        ]
+      ],
+      "text_tags": [
+        "npu:4",
+        [
+          5948
+        ]
+      ],
+      "visual_condition": [
+        "npu:4",
+        [
+          5888,
+          96
+        ]
+      ],
+      "request_context": {
+        "text_embeddings": [
+          "npu:4",
+          [
+            5948,
+            5120
+          ]
+        ],
+        "text_tags": [
+          "npu:4",
+          [
+            5948
+          ]
+        ],
+        "visual_condition": [
+          "npu:4",
+          [
+            5888,
+            96
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "rank": 5,
+    "parameters": {
+      "npu": 40653023417
+    },
+    "data": {
+      "text_embeddings": [
+        "npu:5",
+        [
+          5948,
+          5120
+        ]
+      ],
+      "text_tags": [
+        "npu:5",
+        [
+          5948
+        ]
+      ],
+      "visual_condition": [
+        "npu:5",
+        [
+          5888,
+          96
+        ]
+      ],
+      "request_context": {
+        "text_embeddings": [
+          "npu:5",
+          [
+            5948,
+            5120
+          ]
+        ],
+        "text_tags": [
+          "npu:5",
+          [
+            5948
+          ]
+        ],
+        "visual_condition": [
+          "npu:5",
+          [
+            5888,
+            96
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "rank": 6,
+    "parameters": {
+      "npu": 40653023417
+    },
+    "data": {
+      "text_embeddings": [
+        "npu:6",
+        [
+          5948,
+          5120
+        ]
+      ],
+      "text_tags": [
+        "npu:6",
+        [
+          5948
+        ]
+      ],
+      "visual_condition": [
+        "npu:6",
+        [
+          5888,
+          96
+        ]
+      ],
+      "request_context": {
+        "text_embeddings": [
+          "npu:6",
+          [
+            5948,
+            5120
+          ]
+        ],
+        "text_tags": [
+          "npu:6",
+          [
+            5948
+          ]
+        ],
+        "visual_condition": [
+          "npu:6",
+          [
+            5888,
+            96
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "rank": 7,
+    "parameters": {
+      "npu": 40653023417
+    },
+    "data": {
+      "text_embeddings": [
+        "npu:7",
+        [
+          5948,
+          5120
+        ]
+      ],
+      "text_tags": [
+        "npu:7",
+        [
+          5948
+        ]
+      ],
+      "visual_condition": [
+        "npu:7",
+        [
+          5888,
+          96
+        ]
+      ],
+      "request_context": {
+        "text_embeddings": [
+          "npu:7",
+          [
+            5948,
+            5120
+          ]
+        ],
+        "text_tags": [
+          "npu:7",
+          [
+            5948
+          ]
+        ],
+        "visual_condition": [
+          "npu:7",
+          [
+            5888,
+            96
+          ]
+        ]
+      }
+    }
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "commit": "0de102576912c0cc40094c2b7e6c93e79f3f670b",
+  "http_status": 200,
+  "world_size": 8,
+  "mp4_sha256": "adc44cda45e245c74f3d079b92854190df59e35f8041e00d12a99cbaf3d95804",
+  "bytes": 3684168,
+  "streams": [
+    {
+      "codec_type": "video",
+      "codec_name": "h264",
+      "width": 1344,
+      "height": 768,
+      "avg_frame_rate": "24/1",
+      "nb_frames": "107",
+      "start_time": "0.000000",
+      "duration": "4.458333"
+    },
+    {
+      "codec_type": "audio",
+      "codec_name": "aac",
+      "sample_rate": "32000",
+      "channels": 2,
+      "avg_frame_rate": "0/0",
+      "nb_frames": "141",
+      "start_time": "0.000000",
+      "duration": "4.450000"
+    }
+  ],
+  "start_delta_seconds": 0.0,
+  "end_delta_seconds": 0.00833299999999948,
+  "decoded_video_sha256": "88ad841ca0e25f0d6bce4fe57715401d6a341a67c6804c0ddd569bd118be78bf",
+  "decoded_audio_sha256": "7285c8e2e0aeed7d6ce4781084c808e7026f50f71f361da5d2324696c548c2b7",
+  "decoded_audio_max_dbfs": -9.7
+}

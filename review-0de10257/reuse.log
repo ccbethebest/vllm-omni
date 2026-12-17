@@ -1,0 +1,9 @@
+rank=0 MiniMax-H3 reference-KV enabled: layers=50, global_ref_rows=5888, refresh_interval=8, device=npu:0, ring_size=2, host_quantization=none, skip_reference_projection=True, cache_layout=post_ulysses
+rank=0 RAINFUSION_ATTN reference-KV reuse active: reference_rows=5888, target_q_rows=38560, mode=padded_query; dummy reference outputs discarded.
+rank=1 MiniMax-H3 reference-KV enabled: layers=50, global_ref_rows=5888, refresh_interval=8, device=npu:1, ring_size=2, host_quantization=none, skip_reference_projection=True, cache_layout=post_ulysses
+rank=2 MiniMax-H3 reference-KV enabled: layers=50, global_ref_rows=5888, refresh_interval=8, device=npu:2, ring_size=2, host_quantization=none, skip_reference_projection=True, cache_layout=post_ulysses
+rank=3 MiniMax-H3 reference-KV enabled: layers=50, global_ref_rows=5888, refresh_interval=8, device=npu:3, ring_size=2, host_quantization=none, skip_reference_projection=True, cache_layout=post_ulysses
+rank=4 MiniMax-H3 reference-KV enabled: layers=50, global_ref_rows=5888, refresh_interval=8, device=npu:4, ring_size=2, host_quantization=none, skip_reference_projection=True, cache_layout=post_ulysses
+rank=5 MiniMax-H3 reference-KV enabled: layers=50, global_ref_rows=5888, refresh_interval=8, device=npu:5, ring_size=2, host_quantization=none, skip_reference_projection=True, cache_layout=post_ulysses
+rank=6 MiniMax-H3 reference-KV enabled: layers=50, global_ref_rows=5888, refresh_interval=8, device=npu:6, ring_size=2, host_quantization=none, skip_reference_projection=True, cache_layout=post_ulysses
+rank=7 MiniMax-H3 reference-KV enabled: layers=50, global_ref_rows=5888, refresh_interval=8, device=npu:7, ring_size=2, host_quantization=none, skip_reference_projection=True, cache_layout=post_ulysses
